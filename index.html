@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>what-is-for-dinner</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+    <nav class="navbar shadow-sm">
+  <div class="container flex-wrap">
+    <div class=" navbar-brand p-0 m-0 align-items-center d-flex flex-wrap">
+        <div class="icon">
+            <i class="fa-solid fa-utensils" style="color: rgb(255, 255, 255);"></i>
+        </div>
+<div class="content-brand">
+    <h1>What's For Dinner</h1>
+    <p>Your daily meal inspiration</p>
+</div>
+    </div>
+    <button class="navbar-toggler"type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu" aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <div class="collapse w-100" id="navbarMenu" >
+    
+        <ul class="navbar-nav ">
+          <li class="nav-item d-flex flex-wrap align-items-center ">
+            <i class="fa-solid fa-bookmark" ></i>
+         <p>Saved Recipes</p>
+          </li>
+          <li class="nav-item d-flex flex-wrap align-items-center ">
+            <i class="fa-solid fa-clock-rotate-left" ></i>
+            <p>Recent</p>
+          </li>
+          <li class="nav-item d-flex flex-wrap align-items-center ">
+           <i class="fa-solid fa-gear" ></i>
+           <p>Settings</p> 
+          </li>
+          <li class="nav-item last-li d-flex flex-wrap align-items-center">
+           <div class="img-holder">
+            <img src="images/imgi_1_avatar-4.jpg" alt="my profile photo">
+           </div>
+            <p>Profile</p>
+          </li>
+        </ul>
+      
+    </div>
+  </div>
+</nav>
+<main>
+
+  <section id="hero">
+     <div class="main-content mx-auto py-9 px-7 ">
+      <div class="row inner">
+<div class="lg:col-5  left p-0  position-relative">
+  
+    <img src="https://images.unsplash.com/photo-1612874742237-6526221588e3?q=80&w=800&auto=format&fit=crop" alt="gourmet spaghetti carbonara pasta dish, professional food photography, appetizing" id="imagecover">
+    <div class="rating">
+      <i class="fa-solid fa-star text-sm me-3" style="color: rgb(255, 212, 59);"></i>
+      <p class="first-p text-sm"id="ratingaverge">4.8</p>
+      <p class="sec-p text-xs" id="ratingquantity">(234 reviews)</p>
+    </div>
+    <div class="info d-flex">
+<div class="part text-center">
+  <i class="fa-solid fa-clock first-line" style="color: rgb(255, 105, 0);"></i>
+<p class="sec-line">Prep Time</p>
+<p class="third-line" id="preptime">15 min</p>
+</div>
+<div class="part text-center">
+<i class="fa-solid fa-fire-burner first-line" style="color: rgb(251, 44, 54);"></i>
+<p class="sec-line">Cook Time</p>
+<p class="third-line" id="cooktime" >15 min</p>
+</div>
+<div class="part text-center">
+ <i class="fa-solid fa-users first-line" style="color: rgb(43, 127, 255);"></i>
+ <p class="sec-line">Servings</p>
+<p class="third-line" id="servings" >4 people</p>
+</div>
+    </div>
+  
+</div>
+<div class="lg:col-7 right">
+  <div class="d-flex first">
+    <div class="left-part">
+  <div class="spans">
+    <span class="first-span" id="diffculty">Easy</span>
+    <span class="sec-span" id="category">Italian</span>
+  </div>
+<h2 id="name">Creamy Spaghetti Carbonara</h2>
+<p id="description">A classic Italian pasta dish with eggs, cheese, and pancetta</p>
+</div>
+<div class="d-flex right-part">
+  <button>
+<i class="fa-solid fa-bookmark" style="color: rgb(245, 73, 0);"></i>
+  </button>
+<button class="last-button">
+  <i class="fa-solid fa-share-nodes" style="color: rgb(245, 73, 0);"></i>
+</button>
+</div>
+</div>
+<div class="time-warn d-none" id="timewarn">
+  <div class="d-flex align-items-center content">
+    <i class="fa-solid fa-triangle-exclamation"></i>
+    <div class="ps">
+      <p class="first-p">Extended Preparation Time</p>
+      <p class="sec-p">This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+    </div>
+
+  </div>
+</div>
+<ul class="nav nav-tabs " id="myTab" role="tablist">
+  <li class="nav-item" role="presentation">
+    <button class="nav-link active" id="ingredients-tab" data-bs-toggle="tab" data-bs-target="#ingredients-tab-pane" type="button" role="tab" aria-controls="ingredients-tab-pane" aria-selected="true">
+      <i class="fa-solid fa-list-check"></i>
+    <p>Ingredients</p>
+    </button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="instructions-tab" data-bs-toggle="tab" data-bs-target="#instructions-tab-pane" type="button" role="tab" aria-controls="instructions-tab-pane" aria-selected="false">
+     <i class="fa-solid fa-book-open"></i>
+      <p>Instructions</p>
+    </button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="nutrition-tab" data-bs-toggle="tab" data-bs-target="#nutrition-tab-pane" type="button" role="tab" aria-controls="nutrition-tab-pane" aria-selected="false">
+    <i class="fa-solid fa-chart-pie"></i>
+<p>Nutrition</p>
+    </button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="cheftips-tab" data-bs-toggle="tab" data-bs-target="#cheftips-tab-pane" type="button" role="tab" aria-controls="cheftips-tab-pane" aria-selected="false">
+      <i class="fa-solid fa-lightbulb"></i>
+      <p>Chef's Tips</p>
+    </button>
+  </li>
+  
+</ul>
+<div class="tab-content" id="myTabContent">
+  <div class="tab-pane show active" id="ingredients-tab-pane" role="tabpanel" aria-labelledby="ingredients-tab" tabindex="0">
+    <ul id="ingredients">
+      <li>
+        <span>1</span>
+        <p>400g spaghetti pasta</p>
+      </li>
+      <li>
+        <span>2</span>
+        <p>200g pancetta or guanciale, diced</p>
+      </li>
+      <li>
+        <span>3</span>
+        <p>4 large eggs</p>
+      </li>
+      <li>
+        <span>4</span>
+        <p>100g Pecorino Romano cheese, grated</p>
+      </li>
+      <li>
+        <span>5</span>
+        <p>50g Parmesan cheese, grated</p>
+      </li>
+      <li>
+        <span>6</span>
+        <p>Freshly ground black pepper</p>
+      </li>
+      <li class="last-li">
+        <span>7</span>
+        <p>Salt for pasta water</p>
+      </li>
+    </ul>
+  </div>
+  <div class="tab-pane" id="instructions-tab-pane" role="tabpanel" aria-labelledby="instructions-tab" tabindex="0">
+     <ul class="instructions" id="instructions">
+      <li>
+        <span>1</span>
+        <p>Bring a large pot of salted water to boil. Cook spaghetti according to package directions until al dente.</p>
+      </li>
+      <li>
+        <span>2</span>
+        <p>While pasta cooks, heat a large skillet over medium heat. Add diced pancetta and cook until crispy, about 5-7 minutes.</p>
+      </li>
+      <li>
+        <span>3</span>
+        <p>In a bowl, whisk together eggs, grated Pecorino Romano, and Parmesan cheese. Add plenty of freshly ground black pepper.</p>
+      </li>
+      <li>
+        <span>4</span>
+        <p>Reserve 1 cup of pasta cooking water before draining. Drain pasta and immediately add to the skillet with pancetta.</p>
+      </li>
+      <li>
+        <span>5</span>
+        <p>Remove skillet from heat. Quickly pour in egg mixture while tossing pasta vigorously. Add reserved pasta water as needed to create a creamy sauce.</p>
+      </li>
+      <li class="last-li">
+        <span>6</span>
+        <p>Serve immediately with extra cheese and black pepper on top. Enjoy your authentic carbonara!</p>
+      </li>
+    </ul>
+  </div>
+  <div class="tab-pane" id="nutrition-tab-pane" role="tabpanel" aria-labelledby="nutrition-tab" tabindex="0">
+    <div class="row g-0">
+      <div class=" col-12 md:col-6 pb-3 contain1">
+
+        <div class=" d-flex flex-wrap item item1" >
+          <div class="d-flex flex-wrap align-items-center">
+            <span><i class="fa-solid fa-fire"></i></span>
+            <p class="first-p">Calories</p>
+          </div>
+          <p class="sec-p" id="calories">520 kcal</p>
+        </div>
+      </div>
+      <div class="col-12 md:col-6 pt-3 pb-3 contain2">
+
+        <div class="  d-flex flex-wrap item item2" >
+          <div class="d-flex flex-wrap align-items-center">
+            <span><i class="fa-solid fa-dumbbell"></i></span>
+            
+            <p class="first-p">Protein</p>
+          </div>
+          <p class="sec-p" id="protein">28g</p>
+        </div>
+      </div>
+      <div class="col-12 md:col-6 pt-3 pb-3 contain3">
+
+        <div class="  d-flex flex-wrap item item3" >
+          <div class="d-flex flex-wrap align-items-center">
+            <span> <i class="fa-solid fa-wheat-awn"></i></span>
+           
+            <p class="first-p">Carbohydrates</p>
+          </div>
+          <p class="sec-p" id="carbo">62g</p>
+        </div>
+      </div>
+<div class="col-12 md:col-6 pt-3 pb-3 contain4">
+
+  <div class="  d-flex flex-wrap item item4" >
+    <div class="d-flex flex-wrap align-items-center">
+      <span><i class="fa-solid fa-droplet"></i></span>
+      
+      <p class="first-p">Fat</p>
+    </div>
+    <p class="sec-p" id="fat">18g</p>
+  </div>
+</div>
+<div class="col-12 md:col-6 pt-3 pb-3 contain5">
+
+  <div class="  d-flex flex-wrap item item5" >
+    <div class="d-flex flex-wrap align-items-center">
+      <span><i class="fa-solid fa-seedling"></i></span>
+      
+      <p class="first-p">Fiber</p>
+    </div>
+    <p class="sec-p" id="fiber">3g</p>
+  </div>
+</div>
+<div class=" col-12 md:col-6 pt-3 contain6">
+
+  <div class=" d-flex flex-wrap item item6" >
+    <div class="d-flex flex-wrap align-items-center">
+      <span> <i class="fa-solid fa-cube"></i></span>
+    
+      <p class="first-p" >Sodium</p>
+    </div>
+    <p class="sec-p" id="sodium">680mg</p>
+  </div>
+</div>
+    </div>
+  </div>
+  <div class="tab-pane" id="cheftips-tab-pane" role="tabpanel" aria-labelledby="cheftips-tab" tabindex="0">
+   <div class="d-flex flex-wrap item">
+    <i class="fa-solid fa-circle-check"></i>
+    <p>Use room temperature eggs for a smoother sauce consistency</p>
+   </div>
+   <div class="d-flex flex-wrap item">
+    <i class="fa-solid fa-circle-check "></i>
+    <p>Work quickly when mixing eggs with hot pasta to avoid scrambling</p>
+   </div>
+   <div class="d-flex flex-wrap item">
+    <i class="fa-solid fa-circle-check "></i>
+    <p>Reserve extra pasta water - it's the secret to perfect creaminess</p>
+   </div>
+   <div class="d-flex flex-wrap item">
+    <i class="fa-solid fa-circle-check "></i>
+    <p>Freshly grated cheese makes all the difference in flavor</p>
+   </div>
+   <div class="d-flex flex-wrap item last-item">
+    <i class="fa-solid fa-circle-check "></i>
+    <p>Never add cream - authentic carbonara is made with eggs only</p>
+   </div>
+  </div>
+  
+</div>
+<div class="bottom">
+
+  <button onclick="random_recipe()">
+    <i class="fa-solid fa-arrows-rotate"></i>
+    <p>Try Another Recipe</p>
+  </button>
+</div>
+</div>
+</div>
+     </div>
+  </section>
+</main>
+
+    <script  type="module" src="js/bootstrap.bundle.min.js" ></script>
+    <script src="js/all.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>

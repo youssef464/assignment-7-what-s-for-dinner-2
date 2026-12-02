@@ -1,0 +1,155 @@
+@media (min-width:768px){
+    .navbar .collapse{
+        display: flex ;
+        width: auto ;
+height: auto;
+    }
+    h1{
+        font-size: 1.5rem;
+        line-height: 2rem;
+    }
+    .navbar .container .navbar-brand .content-brand p{
+        font-size: .875rem;
+        line-height: 20px;
+    }
+    .navbar .container #navbarMenu{
+    border-top: none;
+    padding-block: 0;
+    margin-top:0;
+}
+
+.navbar .container #navbarMenu .navbar-nav{
+    flex-direction: row;
+    gap: 20px;
+}
+.navbar .container #navbarMenu .navbar-nav .nav-item{
+    cursor: default;
+    margin-bottom: 0;
+}
+.navbar .container #navbarMenu .navbar-nav .nav-item:hover svg{
+    color: rgb(74, 85, 101);
+}
+.navbar .container #navbarMenu  .navbar-nav .nav-item svg{
+    margin-right: 0;
+}
+.navbar .container #navbarMenu  .navbar-nav .nav-item svg:hover {
+    color: #f54a00;
+    cursor: pointer;
+}
+.navbar-nav .nav-item p{
+    display: none;
+}
+.navbar .container #navbarMenu .navbar-nav .nav-item .img-holder img{
+    width: 40px;
+    height: 40px;
+    margin-right: 0;
+}
+    .navbar-toggler{
+        display: none ;
+    }
+    #hero .main-content .inner .left .rating svg{
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+    #hero .main-content .inner .left .rating .first-p{
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+    #hero .main-content .inner .left .info{
+        padding: 1.5rem;
+    }
+    #hero .main-content .inner .left .info .part .first-line{
+font-size: 1.5rem;
+line-height: 1.3333;
+}
+ #hero .main-content .inner .left .info .part .sec-line{
+font-size: .875rem;
+     line-height : 1.42857;
+    
+
+ }
+ #hero .main-content .inner .left .info .part .third-line{
+    font-size: 1rem;
+    line-height: 1.5;
+
+}
+#hero .main-content .inner .right .first{
+    flex-direction: row;
+}
+#hero .main-content .inner .right .first .left-part h2{
+    font-size: 2.25rem;
+    line-height: 1.111111;
+}
+#hero .main-content .inner .right .first .left-part p{
+    font-size: 1.125rem;
+    line-height: 1.55556;
+}
+#hero .main-content .inner .right .first .right-part {
+    align-self: center;
+    order: 0;
+    
+}
+#hero .main-content .inner .right .time-warn .content .ps .first-p{
+    font-size: 1rem;
+    line-height: 1.5;
+}
+#hero .main-content .inner .right .time-warn .content .ps .sec-p{
+    font-size: .875rem;
+    line-height: 1.42857;
+    
+}
+#hero .main-content .inner .right .nav-tabs .nav-item .nav-link{
+    font-size: 1rem;
+    line-height: 1.5;
+}
+#hero .main-content .inner .right .nav-tabs .nav-item .nav-link svg{
+    margin-right: .5rem;
+}
+#hero .main-content .inner .right .tab-content #nutrition-tab-pane .row .item .first-p{
+font-size: 1rem;
+line-height: 1.5;}
+
+#hero .main-content .inner .right .tab-content #nutrition-tab-pane .row .item .sec-p{
+font-size: 1.25rem;
+line-height: 1.4;}
+
+#hero .main-content .inner .right .tab-content #nutrition-tab-pane .row .contain1{
+    padding: 0 .5rem .5rem 0;
+}
+#hero .main-content .inner .right .tab-content #nutrition-tab-pane .row .contain2{
+    padding: 0 0 .5rem .5rem;
+}
+#hero .main-content .inner .right .tab-content #nutrition-tab-pane .row .contain3{
+    padding: .5rem .5rem .5rem 0;
+}
+#hero .main-content .inner .right .tab-content #nutrition-tab-pane .row .contain4{
+    padding: .5rem 0 .5rem .5rem;
+}
+#hero .main-content .inner .right .tab-content #nutrition-tab-pane .row .contain5{
+    padding: .5rem .5rem 0 0;
+}
+#hero .main-content .inner .right .tab-content #nutrition-tab-pane .row .contain6{
+    padding: .5rem 0 0 .5rem;
+}
+#hero .main-content .inner .right .bottom button{
+font-size: 1rem;
+line-height: 1.5;
+padding-block: .75rem;
+padding-inline: 1.5rem;
+
+}
+#hero .main-content .inner .right .bottom button svg{
+    margin-right: .5rem;
+}
+}
+@media (min-width:64rem) {
+    #hero .main-content .inner{
+        height: 750px;
+    }
+    #hero .main-content .inner .left{
+        height: 100%;
+    }
+    #hero .main-content .inner .right{
+       padding: 2.5rem;
+    }
+}
